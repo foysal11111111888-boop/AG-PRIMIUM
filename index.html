@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+	<meta charset="utf-8" />
+	<meta content="width=device-width, initial-scale=1.0" name="viewport" />
+	<title>ToP UP App - Premium Edition</title>
+	<!-- Tailwind CSS v3 CDN -->
+	<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+	<link href="https://fonts.googleapis.com" rel="preconnect" />
+	<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+	<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet" />
+	<script>
+	tailwind.config = {
+		theme: {
+			extend: {
+				colors: {
+					'neon-blue': '#00f2ff',
+					'neon-purple': '#7000ff',
+					'dark-bg': '#0a0a0c',
+					'glass-bg': 'rgba(255, 255, 255, 0.05)',
+				},
+				fontFamily: {
+					'bangla': ['Hind Siliguri', 'sans-serif'],
+				},
+			}
+		}
+	}
+	</script>
+	<style data-purpose="custom-animations">
+	@keyframes glow {
+		0%,
+		100% {
+			box-shadow: 0 0 15px rgba(0, 242, 255, 0.4);
+		}
+		50% {
+			box-shadow: 0 0 30px rgba(112, 0, 255, 0.6);
+		}
+	}
+	
+	.animate-glow {
+		animation: glow 3s ease-in-out infinite;
+	}
+	
+	.glass-effect {
+		backdrop-filter: blur(12px);
+		border: 1px solid rgba(255, 255, 255, 0.1);
+	}
+	
+	.gradient-text {
+		background: linear-gradient(to right, #00f2ff, #7000ff);
+		-webkit-background-clip: text;
+		-webkit-text-fill-color: transparent;
+	}
+	</style>
+	<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+</head>
+
+<body class="bg-dark-bg text-white font-bangla selection:bg-neon-purple selection:text-white">
+	<!-- BEGIN: Navigation -->
+	<nav class="fixed top-0 w-full z-50 glass-effect bg-black/40" data-purpose="main-navigation">
+		<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+			<div class="flex justify-between items-center h-20">
+				<div class="flex items-center gap-3">
+					<!-- Logo Placeholder -->
+					<div class="w-10 h-10 bg-gradient-to-br from-neon-blue to-neon-purple rounded-xl flex items-center justify-center shadow-lg shadow-neon-blue/20"><span class="material-symbols-outlined text-white text-2xl">sports_esports</span></div> <span class="text-xl font-bold tracking-tight">ToP UP <span class="text-neon-blue">Hub</span></span>
+				</div>
+				<div class="hidden md:flex space-x-8 text-sm font-medium uppercase tracking-widest text-gray-300"> <a class="hover:text-neon-blue transition-colors" href="#">Home</a> <a class="hover:text-neon-blue transition-colors" href="#about">About</a> <a class="hover:text-neon-blue transition-colors" href="#features">Features</a> <a class="hover:text-neon-blue transition-colors" href="#gallery">Gallery</a> </div>
+				<div> <a class="px-6 py-2 rounded-full border border-neon-blue/50 text-neon-blue hover:bg-neon-blue hover:text-dark-bg transition-all duration-300 inline-block" href="https://www.mediafire.com/file/h8ysc4lwudlapgk/AG_STORE.apk/file">
+            Download App
+          </a> </div>
+			</div>
+		</div>
+	</nav>
+	<!-- END: Navigation -->
+	<!-- BEGIN: HeroSection -->
+	<section class="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden" data-purpose="hero-banner">
+		<!-- Background Decor -->
+		<div class="absolute top-1/4 -left-20 w-96 h-96 bg-neon-blue/10 rounded-full blur-[120px]"></div>
+		<div class="absolute bottom-1/4 -right-20 w-96 h-96 bg-neon-purple/10 rounded-full blur-[120px]"></div>
+		<div class="max-w-4xl mx-auto px-4 text-center z-10">
+			<div class="flex justify-center mb-8"> <img alt="Gaming Logo" class="w-[250px] h-[250px] object-contain rounded-2xl" src="https://i.postimg.cc/Zqc48ydL/file_00000000771872079bf4b84d74af9d93.png" /> </div>
+			<h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight">
+        আপনার <span class="gradient-text">টপ আপ</span> যাত্রা শুরু করুন
+      </h1>
+			<p class="text-lg md:text-xl text-gray-400 mb-10 leading-relaxed max-w-2xl mx-auto"> অ্যাপ কেনা-বেচার জন্য একটি সামাজিক প্ল্যাটফর্ম যেখানে আপনি পাবেন সর্বোচ্চ নিরাপত্তা এবং সাশ্রয়ী মূল্য। আজই আপনার গেমিং ইকোসিস্টেম গড়ে তুলুন। </p>
+			<div class="flex sm:flex-row items-center justify-center gap-6"> <a class="group relative px-10 py-4 bg-gradient-to-r from-neon-blue to-neon-purple rounded-2xl font-bold text-lg transition-all hover:scale-105 animate-glow inline-flex items-center justify-center" href="https://www.mediafire.com/file/h8ysc4lwudlapgk/AG_STORE.apk/file">
+          Download App
+          <div class="absolute inset-0 rounded-2xl bg-white/20 opacity-0 group-hover:opacity-100 transition-opacity"></div>
+</a>
+				<a href="#about" class="px-10 py-4 glass-effect rounded-2xl font-bold text-lg hover:bg-white/10 transition-all">
+ Learn More
+</a>
+			</div>
+		</div>
+	</section>
+	<!-- END: HeroSection -->
+	<!-- BEGIN: StatsSection -->
+	<section class="py-12 relative z-10" data-purpose="user-statistics">
+		<div class="max-w-7xl mx-auto px-4">
+			<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+				<!-- Stat Item 1 -->
+				<div class="glass-effect p-8 rounded-3xl text-center transform hover:-translate-y-2 transition-transform">
+					<div class="text-neon-blue mb-4 flex justify-center"><span class="material-symbols-outlined text-4xl">download</span></div>
+					<h3 class="text-4xl font-bold mb-1">200+</h3>
+					<p class="text-gray-400 uppercase tracking-widest text-sm">Downloads</p>
+				</div>
+				<!-- Stat Item 2 -->
+				<div class="glass-effect p-8 rounded-3xl text-center border-t-2 border-neon-purple/30 transform hover:-translate-y-2 transition-transform">
+					<div class="text-neon-purple mb-4 flex justify-center"><span class="material-symbols-outlined text-4xl">groups</span></div>
+					<h3 class="text-4xl font-bold mb-1">200+</h3>
+					<p class="text-gray-400 uppercase tracking-widest text-sm">Active Users</p>
+				</div>
+				<!-- Stat Item 3 -->
+				<div class="glass-effect p-8 rounded-3xl text-center transform hover:-translate-y-2 transition-transform">
+					<div class="text-neon-blue mb-4 flex justify-center"><span class="material-symbols-outlined text-4xl">shopping_bag</span></div>
+					<h3 class="text-4xl font-bold mb-1">400+</h3>
+					<p class="text-gray-400 uppercase tracking-widest text-sm">Happy Buyers</p>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- END: StatsSection -->
+	<!-- BEGIN: AboutSection -->
+	<section class="py-24 relative" data-purpose="about-us" id="about">
+		<div class="max-w-7xl mx-auto px-4">
+			<div class="flex flex-col lg:flex-row items-center gap-16">
+				<div class="flex-1">
+					<div class="glass-effect p-8 md:p-12 rounded-[2rem] relative overflow-hidden">
+						<div class="absolute -top-10 -right-10 w-40 h-40 bg-neon-purple/20 rounded-full blur-3xl"></div>
+						<h2 class="text-3xl font-bold mb-6">নিরাপদ এবং নির্ভরযোগ্য প্ল্যাটফর্ম</h2>
+						<p class="text-gray-300 leading-relaxed mb-6"> আমরা আপনাকে প্রদান করছি একটি আধুনিক ইকোসিস্টেম যেখানে অ্যাপ কেনা এবং বেচা অত্যন্ত সহজ। আমাদের লক্ষ্য হলো প্রতিটি ব্যবহারকারীকে একটি ঝামেলামুক্ত অভিজ্ঞতা প্রদান করা। আপনার সকল ট্রানজ্যাকশন এখানে সুরক্ষিত। </p>
+						<ul class="space-y-4">
+							<li class="flex items-center gap-3"> <span class="w-6 h-6 rounded-full bg-neon-blue/20 flex items-center justify-center text-neon-blue">✓</span> <span>দ্রুত ডেলিভারি ব্যবস্থা</span> </li>
+							<li class="flex items-center gap-3"> <span class="w-6 h-6 rounded-full bg-neon-blue/20 flex items-center justify-center text-neon-blue">✓</span> <span>স্বচ্ছ লেনদেন প্রক্রিয়া</span> </li>
+							<li class="flex items-center gap-3"> <span class="w-6 h-6 rounded-full bg-neon-blue/20 flex items-center justify-center text-neon-blue">✓</span> <span>সেরা কোয়ালিটি কোড</span> </li>
+						</ul>
+					</div>
+				</div>
+				<div class="flex-1 grid grid-cols-2 gap-4"> <img alt="UI Element 1" class="rounded-3xl border border-white/10" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWTF2YjOgV-qanBNDM-5sAIiaPA25U12yQ0eJXMtIOYDMfRto9PlV8zIMM_VGBs1VXvUkKZe8yZfntnCMBzsTvmzsDr0Jr2NgCCQ0R7GxIaU2B0c6ZTGIXoofwazDz1Pfem9cHYnn7fQY3cUpyIkT56mWTou5dpUX_9u2BmJwzP1_gEoTaVCw5SQSKHifiZWErdYr0K_VW6ycdzpaufVcKL_4aQS195kZEkF3nBwkZdz1B6B_hpZ9oJbkfM51knIcM2EQGnb7rLd4" /> <img alt="UI Element 2" class="rounded-3xl border border-white/10 mt-8" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBHmJStbwfnl6id0l2nhL9dCFuDzQvxrqa6m1ODOMOevvxpOPGSPWviB3oNTelS9px25eJBAjHK71hpIFgE3KPohRb3SRvJAPFOzWoAfWxx7ctXUH2WhuYO9gXSkFoOX6dC2hO5QvKc0nMqMFHoSRXAcPBC913za_0CpMjU8QbM8ue648nTXCUAA-L6atA2Qm5KeZaBn-R52M2qDTuGkKJPsGJiDi7-t101eS9yDbwuXGvefN7tXi3FfwLS6zplZpMyyrK3Pj-JWbc" /> </div>
+			</div>
+		</div>
+	</section>
+	<!-- END: AboutSection -->
+	<!-- BEGIN: FeaturesSection -->
+	<section class="py-24 bg-black/30" data-purpose="key-features" id="features">
+		<div class="max-w-7xl mx-auto px-4">
+			<div class="text-center mb-16">
+				<h2 class="text-4xl font-bold mb-4">কেন আমাদের বেছে নিবেন?</h2>
+				<div class="h-1.5 w-24 bg-gradient-to-r from-neon-blue to-neon-purple mx-auto rounded-full"></div>
+			</div>
+			<div class="grid grid-cols-1 md:grid-cols-2 gap-10">
+				<!-- Feature 1 -->
+				<div class="p-10 rounded-3xl glass-effect flex gap-6 group hover:border-neon-blue/50 transition-all">
+					<div class="shrink-0 w-16 h-16 bg-neon-blue/10 rounded-2xl flex items-center justify-center group-hover:bg-neon-blue/20 transition-colors"><span class="material-symbols-outlined text-3xl text-neon-blue">support_agent</span></div>
+					<div>
+						<h3 class="text-2xl font-bold mb-3">কাস্টমার সাপোর্ট</h3>
+						<p class="text-gray-400">২৪/৭ আমাদের ডেডিকেটেড সাপোর্ট টিম আপনার যেকোনো সমস্যার সমাধানে প্রস্তুত। আমরা প্রতিটি ক্লায়েন্টকে সর্বোচ্চ গুরুত্ব দেই।</p>
+					</div>
+				</div>
+				<!-- Feature 2 -->
+				<div class="p-10 rounded-3xl glass-effect flex gap-6 group hover:border-neon-purple/50 transition-all">
+					<div class="shrink-0 w-16 h-16 bg-neon-purple/10 rounded-2xl flex items-center justify-center group-hover:bg-neon-purple/20 transition-colors"><span class="material-symbols-outlined text-3xl text-neon-purple">payments</span></div>
+					<div>
+						<h3 class="text-2xl font-bold mb-3">সেরা মূল্য</h3>
+						<p class="text-gray-400">মার্কেটের সবচেয়ে সাশ্রয়ী মূল্যে প্রিমিয়াম কোয়ালিটি টপ আপ অ্যাপ এখন আপনার হাতের নাগালে। কোনো লুকানো চার্জ নেই।</p>
+					</div>
+				</div>
+			</div>
+		</div>
+	</section>
+	<!-- END: FeaturesSection -->
+	<!-- BEGIN: AppGallery -->
+	<section class="py-24 overflow-hidden" data-purpose="app-showcase" id="gallery">
+		<div class="max-w-7xl mx-auto px-4 mb-12 text-center">
+			<h2 class="text-4xl font-bold">অ্যাপ গ্যালারি</h2>
+			<p class="mt-4 text-gray-400">আমাদের প্রিমিয়াম অ্যাপ ইন্টারফেসের এক ঝলক</p>
+		</div>
+		<div class="flex gap-6 overflow-x-auto pb-12 px-4 no-scrollbar">
+			<!-- Screenshot 1 -->
+			<div class="shrink-0 w-64 h-[500px] rounded-[2.5rem] border-8 border-gray-900 overflow-hidden shadow-2xl"> <img alt="App Screen 1" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBeXaS-47TXul_vAl8pDlDu35gfNuTfYTQ94862_nWne1dohL4ogBbvdaI3mUDEjysz3jFM7zLqt8Okcos9MLCyieNOn-m-b7xjspeKoF8J5KQyo-bg6ZpVYn2zt2Y-09PsQb0WR4tUkXA0bWf5I5fwz42WR8oQXl0kb3axJtKrVEE0AZPsGGBjucmUP1zEFyLVLbc0yPAFHAhD972klLhkMu95_23e8nQKz8aUbFTiDTbzhCBpYjz2cLZbhxfOYLubdLl0LQQe0fY" /> </div>
+			<!-- Screenshot 2 -->
+			<div class="shrink-0 w-64 h-[500px] rounded-[2.5rem] border-8 border-gray-900 overflow-hidden shadow-2xl"> <img alt="App Screen 2" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi7eRicDIm4r7d6iZz4R7yXwKksdQ5aQhKPwD6L2xbSq0ORp1ENuFDQXTI6SJD5gJyucZTkZpTBDEECpvoeqIS7NTZxG65fmnPjd9hiP1BLFGdhlk5c77cH79ZzvdgWLpyZrVYbOlOZOyTjK92WxpyLIxPSYMkX25y-dpFZaI6AzPpfgvENbsrJN-gI4gY2POMBoiKNMbRnSUlfbRaFzX30vT7DBfU-dCGxbrO_v-afb3CViXQlhX_1cM2NPedHzxm0R-vQG-ce18" /> </div>
+			<!-- Screenshot 3 -->
+			<div class="shrink-0 w-64 h-[500px] rounded-[2.5rem] border-8 border-gray-900 overflow-hidden shadow-2xl scale-110 mx-6 ring-4 ring-neon-blue/30"> <img alt="App Screen 3" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAim3KTltI9gTbgG2DZYlNnlpnu5DMVvQqjD78hzfvx6XffmspH1SbgulnrlnchVxO3iDjQz-71vX3rg0vYx1Wc2_wCdufjOikltJvAVpxbHR1ftOyIO86FF2SlhrEONzttvftfROmEYiZt364P7SX2_svN4BYEBpM7g3CEpy754RY6Xo84tCm4gu4yb5_PZvp6v2FrBv9AKMTywtHoGSiFRkWcKLxL9FX46k2vTCKNCONDLOqW9bt7zxX_FMknZ5KfdttmeR7QhV4" /> </div>
+			<!-- Screenshot 4 -->
+			<div class="shrink-0 w-64 h-[500px] rounded-[2.5rem] border-8 border-gray-900 overflow-hidden shadow-2xl"> <img alt="App Screen 4" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0Gkew3-tAUtkV6z7giCDKza7giVtAzPsCmOydr_XYXiEcXekZPXqZlrEdCC0TD_VcxsZYI9oCnWTcI7R8Id4cl4br-LuLohXIDixkZ0FAusFDu0LkGP0kf609NBRotZswVc1UYGzTpzqV7HhPocvinDVZpA_Hm6OLnpzVo7P3EVHj5yD64L8eywxIPkT3pBFQXAU3ZsIe9IckGtNqfgc5xF2Hue6hWAqu0XPIk9AVgSzbFJaUUg5Kf4HD6zchjasicZ8QXmOSR5I" /> </div>
+			<!-- Screenshot 5 -->
+			<div class="shrink-0 w-64 h-[500px] rounded-[2.5rem] border-8 border-gray-900 overflow-hidden shadow-2xl"> <img alt="App Screen 5" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA9EWhVsyWi0MVAgqbcyGsD-gGDAKoUQSGZ2O_qtceu8xIYK1IwgJyE5DwkBGnkywJ8Aj-U-Dx0HsbDFKbo9xoH_dyKcc9gt1UoMdSIBQkBm6314YlNqLiCo0IL2ONAcrus1ZA_yesV2zG-mFQJmESHf9FLIOvVQEYAjBR8q_YNakD9gaHjZucJS6QACSZ3hXpO4rv7B_2F0qPt1xOJNw38OCdBs-9bdXF-eA1zauSGsMPQV9wwAXvhU8zMjJF4Ie0-dTwC9UJp4Ic" /> </div>
+		</div>
+	</section>
+	<!-- END: AppGallery -->
+	<!-- BEGIN: Footer -->
+	<footer class="py-12 border-t border-white/10" data-purpose="site-footer">
+		<div class="max-w-7xl mx-auto px-4">
+			<div class="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
+				<div>
+					<div class="flex items-center gap-3 mb-6">
+						<div class="w-8 h-8 bg-gradient-to-br from-neon-blue to-neon-purple rounded-lg flex items-center justify-center"><span class="material-symbols-outlined text-white text-xl">sports_esports</span></div> <span class="text-xl font-bold">TOP UP <span class="text-neon-blue">Hub</span></span>
+					</div>
+					<p class="text-gray-400 text-sm">বাংলাদেশের সবচেয়ে আধুনিক এবং নিরাপদ অ্যাপ ট্রেডিং প্ল্যাটফর্ম।</p>
+				</div>
+				<div>
+					<h4 class="font-bold mb-6">Quick Links</h4>
+				<ul class="text-gray-400 space-y-3 text-sm">
+<li>Privacy Policy</li>
+<li>Terms of Service</li>
+<li>Refund Policy</li>
+</ul>
+				</div>
+				<div>
+					<h4 class="font-bold mb-6">Connect With Us</h4>
+					<div class="flex gap-4">
+						<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-neon-blue hover:text-dark-bg transition-all" href="https://www.facebook.com/ayan.gaming.282479">
+							<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+								<path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"></path>
+							</svg>
+						</a>
+						<a class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-neon-purple hover:text-dark-bg transition-all" href="https://youtube.com/@ayanreaction-b5g?si=avH76T6hzOjIu-PV">
+							<svg class="w-5 h-5 fill-current" viewbox="0 0 24 24">
+								<path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"></path>
+							</svg>
+						</a>
+					</div>
+				</div>
+			</div>
+			<div class="text-center pt-8 border-t border-white/5 text-gray-500 text-xs"> © 2025  AG STORE. Developed by <span class="text-neon-blue">ADMIN AYAN</span>. All rights reserved. </div>
+		</div>
+	</footer>
+	<!-- END: Footer -->
+</body>
+</html
